@@ -1,0 +1,1 @@
+This is my first C# project that will be uploaded to GitHub. This serves as a test, beginner in coding right now.
